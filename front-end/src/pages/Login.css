@@ -1,0 +1,52 @@
+.body{
+    width: 100vw;
+    height: 100vh;
+    background-color: #d0d0ce;
+}
+.bglogin{
+    position: absolute;
+    top: 20%;
+    left: 15%;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logincard{
+    padding: 0;
+}
+.logincard .left img{
+    width: 700px;
+    height: 580px;
+    object-fit: cover;
+    border-bottom-left-radius: 30px;
+    border-top-left-radius: 30px;
+}
+.logincard .right{
+    background-color: #800;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+.logincard .right input{
+    background-color: #fff;
+    outline: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: #484848;
+}
+.logincard .right .form-group button{
+    border: none;
+    font-weight: 600;
+    font-size: 19px;
+}
+.logincard .right .form-group button:hover{
+    background-color: #0091ff;
+}
+.logincard .right .form-group a{
+    text-decoration: none;
+    color: #4a4a4a;
+}
+.logincard .right .form-group a:hover{
+    text-decoration: dashed;
+    color: #0091ff;
+}
